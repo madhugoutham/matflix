@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Video content (user-specific, too large for git)
+videos/*.mp4
+videos/*.mkv
+videos/*.avi
+videos/*.mov
+videos/*.webm
+videos/*.m4v
+videos/*.wmv
+videos/*.flv
+videos/*.ts
+videos/*.m2ts
+videos/.converted/
+videos/.thumbs/
+
+# Keep the videos folder structure
+!videos/.gitkeep
+!videos/videos.json
+
+# IDE / Editor
+.claude/
+.vscode/
+.idea/
+*.swp
+*.swo

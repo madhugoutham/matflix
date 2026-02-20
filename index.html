@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Matflix - Your Personal Local Video Streaming Platform">
+  <meta name="theme-color" content="#141414">
+
+  <title>Matflix - Your Personal Streaming Platform</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/player.css">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎬</text></svg>">
+</head>
+<body>
+  <!-- ========================================
+       NAVBAR
+       ======================================== -->
+  <nav class="navbar">
+    <div class="navbar-left">
+      <!-- Matflix Logo -->
+      <div class="navbar-logo">
+        <svg viewBox="0 0 160 40" height="32" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="32" font-family="'Bebas Neue', sans-serif" font-size="38" font-weight="700" fill="#e50914" letter-spacing="2">MATFLIX</text>
+        </svg>
+      </div>
+
+      <!-- Navigation Links -->
+      <ul class="navbar-nav">
+        <li><a href="#" class="active">Home</a></li>
+        <li><a href="#">TV Shows</a></li>
+        <li><a href="#">Movies</a></li>
+        <li><a href="#">New & Popular</a></li>
+        <li><a href="#">My List</a></li>
+      </ul>
+    </div>
+
+    <div class="navbar-right">
+      <!-- Search -->
+      <button class="icon-btn search-btn" aria-label="Search">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+        </svg>
+      </button>
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+          <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+        </svg>
+        <input type="text" placeholder="Titles, people, genres" autocomplete="off">
+      </div>
+
+      <!-- Notifications -->
+      <button class="icon-btn" aria-label="Notifications">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.89 2 2 2zm6-6v-5c0-3.07-1.64-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.63 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z"/>
+        </svg>
+      </button>
+
+      <!-- Profile -->
+      <div class="profile-avatar">
+        <div style="width:100%;height:100%;background:linear-gradient(135deg,#e50914,#b20710);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:bold;font-size:14px;">M</div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========================================
+       HERO / BILLBOARD
+       ======================================== -->
+  <section class="hero">
+    <div class="hero-background">
+      <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=1920&q=80" alt="Featured Background">
+    </div>
+    <div class="hero-gradient"></div>
+    <div class="hero-gradient-side"></div>
+
+    <div class="hero-content">
+      <h1 class="hero-title">Your Movie Collection</h1>
+      <div class="hero-meta">
+        <span class="hero-match">98% Match</span>
+        <span class="hero-year">2024</span>
+        <span class="hero-rating">PG-13</span>
+        <span class="hero-duration">2h 15m</span>
+      </div>
+      <p class="hero-description">
+        Welcome to Matflix - your personal streaming service. Add your favorite movies and TV shows to the videos folder to watch them right here.
+      </p>
+      <div class="hero-buttons">
+        <button class="btn btn-primary btn-play">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+          Play
+        </button>
+        <button class="btn btn-secondary btn-info">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+          More Info
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================
+       CONTENT ROWS
+       ======================================== -->
+  <main class="content-section">
+    <!-- Content rows will be dynamically generated by JavaScript -->
+  </main>
+
+  <!-- ========================================
+       MODAL
+       ======================================== -->
+  <div class="modal-backdrop">
+    <div class="modal">
+      <div class="modal-hero">
+        <img src="" alt="Video backdrop">
+        <div class="modal-hero-gradient"></div>
+        <button class="modal-close" aria-label="Close">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/>
+          </svg>
+        </button>
+        <div class="modal-hero-content">
+          <h2 class="hero-title">Video Title</h2>
+          <div class="hero-meta">
+            <span class="hero-match">95%</span>
+            <span class="hero-year">2024</span>
+            <span class="hero-rating">PG-13</span>
+            <span class="hero-duration">2h</span>
+          </div>
+          <div class="hero-buttons">
+            <button class="btn btn-primary modal-play-btn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+              Play
+            </button>
+            <button class="btn-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/></svg>
+            </button>
+            <button class="btn-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M1 21h4V9H1v12zm22-11c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 1 7.59 7.59C7.22 7.95 7 8.45 7 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2z"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="modal-info">
+          <div class="modal-main">
+            <p class="modal-description">
+              A compelling story that will keep you on the edge of your seat.
+            </p>
+          </div>
+          <div class="modal-meta-list">
+            <dl>
+              <dt>Genres:</dt>
+              <dd class="modal-genres">Action, Adventure, Drama</dd>
+              <dt>Audio:</dt>
+              <dd>English, Spanish</dd>
+              <dt>Subtitles:</dt>
+              <dd>English, Spanish, French</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================
+       VIDEO PLAYER
+       ======================================== -->
+  <div id="player-container" class="player-container">
+    <video id="player-video" class="player-video"></video>
+
+    <!-- Loading Spinner -->
+    <div class="player-loading">
+      <div class="loading-spinner"></div>
+    </div>
+
+    <!-- Skip Intro Button -->
+    <button class="skip-intro-btn">Skip Intro</button>
+
+    <!-- Player Overlay -->
+    <div class="player-overlay">
+      <!-- Top Bar -->
+      <div class="player-top">
+        <button class="player-back">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/>
+          </svg>
+          <span class="player-title">Video Title</span>
+        </button>
+      </div>
+
+      <!-- Center Play Button -->
+      <div class="player-center">
+        <button class="player-center-btn" aria-label="Play">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Bottom Controls -->
+      <div class="player-bottom">
+        <!-- Progress Bar -->
+        <div class="player-progress">
+          <div class="player-progress-buffer"></div>
+          <div class="player-progress-fill"></div>
+          <div class="player-progress-handle"></div>
+          <div class="player-progress-tooltip">0:00</div>
+        </div>
+
+        <!-- Control Buttons -->
+        <div class="player-controls">
+          <div class="player-controls-left">
+            <button id="play-pause-btn" class="player-btn" aria-label="Play/Pause">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            </button>
+
+            <button id="skip-back-btn" class="player-btn skip-btn" aria-label="Skip back 10 seconds">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 5V1L7 6l5 5V7c3.31 0 6 2.69 6 6s-2.69 6-6 6-6-2.69-6-6H4c0 4.42 3.58 8 8 8s8-3.58 8-8-3.58-8-8-8z"/>
+              </svg>
+              <span>10</span>
+            </button>
+
+            <button id="skip-forward-btn" class="player-btn skip-btn" aria-label="Skip forward 10 seconds">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 5V1l5 5-5 5V7c-3.31 0-6 2.69-6 6s2.69 6 6 6 6-2.69 6-6h2c0 4.42-3.58 8-8 8s-8-3.58-8-8 3.58-8 8-8z"/>
+              </svg>
+              <span>10</span>
+            </button>
+
+            <div class="volume-control">
+              <button id="mute-btn" class="player-btn" aria-label="Mute/Unmute">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/>
+                </svg>
+              </button>
+              <div class="volume-slider-container">
+                <div class="volume-slider">
+                  <div class="volume-slider-fill" style="width: 100%"></div>
+                </div>
+              </div>
+            </div>
+
+            <span class="player-time current">0:00</span>
+            <span class="player-time">/</span>
+            <span class="player-time duration">0:00</span>
+          </div>
+
+          <div class="player-controls-right">
+            <!-- Quality Selector -->
+            <div class="quality-selector">
+              <button class="quality-label player-btn" aria-label="Quality">
+                <span class="quality-current">HD</span>
+                <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M7 10l5 5 5-5z"/></svg>
+              </button>
+              <div class="quality-menu">
+                <div class="quality-menu-header">Quality</div>
+                <div class="quality-options">
+                  <!-- Dynamically populated -->
+                </div>
+              </div>
+            </div>
+
+            <div class="playback-speed">
+              <span class="speed-label">1x</span>
+              <div class="speed-menu">
+                <div class="speed-option" data-speed="0.5">0.5x</div>
+                <div class="speed-option" data-speed="0.75">0.75x</div>
+                <div class="speed-option active" data-speed="1">1x</div>
+                <div class="speed-option" data-speed="1.25">1.25x</div>
+                <div class="speed-option" data-speed="1.5">1.5x</div>
+                <div class="speed-option" data-speed="2">2x</div>
+              </div>
+            </div>
+
+            <button id="fullscreen-btn" class="player-btn" aria-label="Fullscreen">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/carousel.js"></script>
+  <script src="js/player.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

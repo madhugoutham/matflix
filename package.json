@@ -1,0 +1,15 @@
+{
+  "name": "matflix",
+  "version": "1.0.0",
+  "description": "Your personal Netflix-like streaming platform for local videos",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["netflix", "streaming", "video-player", "local-server", "personal-media"],
+  "author": "madhugoutham",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
